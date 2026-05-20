@@ -2,6 +2,7 @@ import {Composition, Folder} from "remotion";
 
 // Compositions
 import {ShowcaseComposition} from "./compositions/Showcase";
+import {Montage} from "./compositions/Montage";
 
 // Social templates
 import {TikTokVideo} from "./templates/social/TikTokVideo";
@@ -23,6 +24,17 @@ import {PodcastClip} from "./templates/editing/PodcastClip";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Montajes">
+        <Composition
+          id="Montage"
+          component={Montage}
+          durationInFrames={1155}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+      </Folder>
+
       <Folder name="Examples">
         <Composition
           id="Showcase"
